@@ -1,0 +1,6 @@
+configure user model
+first give signup options
+then implement social signup 
+after signinup send user email about welcome
+
+
